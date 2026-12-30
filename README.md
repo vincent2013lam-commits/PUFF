@@ -10,120 +10,253 @@ Interested in making a satisfying twist dumpling fidget goin' viral? Caution: wi
 for this, i recommend Onshape, my fav. and it's beginner friendly. create an account if u haven't already
 
 
+if u are stuck on a particular step, take a look at key words and search up on your browser. otherwise, pay attention closely to the images for most of the minor info. thanks!
+
+
 # DESIGN
 
-i'll split this into three parts:
 
-I - SHAPE
+first up, we'll sketch the dumpling's shape from the Front Plane. an ideal dumpling should be 47 mm x 32 mm. try to make it like this,
 
 
-II - TWIST
+<img width="887" height="681" alt="image" src="https://github.com/user-attachments/assets/32aa608b-4a7f-4b6a-b007-832a8997fe5b" />
 
 
-III - ASSEMBLY
+then u want to revolve it,
 
 
-# I SHAPE
+<img width="1153" height="707" alt="image" src="https://github.com/user-attachments/assets/ccbd937a-86af-4027-ba21-215004d1c527" />
 
-open up a new document and name it whatever u want
 
+we're going to create the twisting motion, start by creating another sketch on the Top Plane, then extrude it
 
-if u can't find any tools that are in these constructions, then find the search tools bar
 
+<img width="935" height="715" alt="image" src="https://github.com/user-attachments/assets/f72be390-ecdc-49c3-8e9c-f60f262da546" />
 
-click on your first sketch and select the top plane. draw a 45 mm up and a 30 mm to the right, that'll be our set up for the bao bun
 
+<img width="595" height="593" alt="image" src="https://github.com/user-attachments/assets/54fd21a7-1279-4e86-a4f4-3b63afe59d8c" />
 
-then will set up our markers! first move ur mouse left and draw a 47 mm line up from the origin line and a 26 mm line up. move ur mouse up and draw a 4 mm line right from any point on the 50 mm line. last, move ur mouse right on the origin line and create a 2mm line from the right end of the 30 mm line.
 
+use the cylindrical face for your helix,
 
-create a spline by selecting the spline tool and using the markers:
 
-- the first click of the spline goes on the right end of the 30 mm line
+<img width="626" height="616" alt="image" src="https://github.com/user-attachments/assets/3b3dde1b-1801-43d2-bdf7-9b7386c36889" />
 
-- the second click lines up with the end of the 2 mm and 26 mm marks
 
-- the third click lines up with the 4 mm and the 47 mm marks
+create another sketch for this split in this specific direction and shape,
 
-- the fourth click ends at the end of the 45 mm line.
 
+<img width="857" height="749" alt="image" src="https://github.com/user-attachments/assets/dcdaee13-9795-4582-b8e4-f77b2d9c1694" />
 
-and click on the white and blue points (by deleting the markers)
 
+sweep it,
 
-you should have something like this:
 
+<img width="908" height="589" alt="image" src="https://github.com/user-attachments/assets/d33ab11d-96b0-414e-9aab-179b303cc478" />
 
-<img width="1208" height="798" alt="image" src="https://github.com/user-attachments/assets/595b8ea3-af41-442e-9541-58f86b3af962" />
 
+then thicken that sweep, 
 
-click the checkmark and head over to the revolve tool. the sketch face is the one you want to revolve, and ur going to revolve it by the 50 mm line.
 
+<img width="852" height="544" alt="image" src="https://github.com/user-attachments/assets/4babcc62-5471-4084-8591-7cf770d63db0" />
 
-you should produce something like a spherical shape:
 
-<img width="1215" height="827" alt="image" src="https://github.com/user-attachments/assets/94529bb8-f715-4fb1-8f5e-c5eb8ba10698" />
+make a circular pattern then split the dumpling by boolean subtract,
 
-and there u have it! the shape of the bao bun
 
+<img width="916" height="674" alt="image" src="https://github.com/user-attachments/assets/b0f1caf6-62a1-4291-99f4-61c10bb25801" />
 
-# II TWIST
 
+<img width="834" height="550" alt="image" src="https://github.com/user-attachments/assets/bf32213f-8b66-4a90-b376-1ca9fe32197a" />
 
-this is going to be a long one so hang tight!
 
+create another sketch to create a new plane for the face,
 
-create a new sketch and select the Top plane. then draw a circle using the center point circle and select the dimension tool to set the diameter to 6 mm. make sure ur sketch is at the bottom of the bun.
 
+<img width="816" height="599" alt="image" src="https://github.com/user-attachments/assets/bbf94c22-7ce6-4eec-9188-fdc53d45e1b1" />
 
-<img width="982" height="799" alt="image" src="https://github.com/user-attachments/assets/58d626a9-89e3-4162-a2ff-461fc9ef3348" />
 
+<img width="1075" height="837" alt="image" src="https://github.com/user-attachments/assets/53e94777-bd28-4bde-ae69-d3e9a2e770c2" />
 
-next, extrude it by 48 mm (Solid, New). make sure it goes through the bun.
 
+create the mouth and then extrude it,
 
-<img width="1066" height="642" alt="Screenshot 2026-12-26 145445" src="https://github.com/user-attachments/assets/6b749bd5-29a6-439e-a791-d18f14fa73cc" />
 
+<img width="1026" height="724" alt="image" src="https://github.com/user-attachments/assets/5bde5ae5-d7a9-49fc-8c88-b5f71c02af77" />
 
-we're going to create the twist's line. head over to the Helix tool and choose your newly made cylinder as the cylindrical face. set the target revolution to 0.15, therefore making the twist appear vertical (if u can't seem to select the cylinder, i recommend hiding the bao bun part)
 
+<img width="1042" height="640" alt="image" src="https://github.com/user-attachments/assets/dfce4fbc-f323-4dd0-9432-2c63f56aa91d" />
 
-<img width="816" height="585" alt="Screenshot 2026-12-26 145651" src="https://github.com/user-attachments/assets/56fca2a2-f3d8-4465-a4f1-5ec2dc6eab1d" />
 
+sketch the eyes and blush, split the sketches with the bao bun faces, then create the hollow eyes and blush
 
-then, create a new sketch and select the top plane. draw a 40 mm from the origin to the right, it should align with the bottom of the helix twist:
 
+<img width="1143" height="676" alt="image" src="https://github.com/user-attachments/assets/5698bf63-79f8-4363-b3b2-62acd6932290" />
 
-<img width="1187" height="769" alt="image" src="https://github.com/user-attachments/assets/2aed57f9-e861-4f84-9b15-7aa4e85f761f" />
 
+<img width="1036" height="676" alt="image" src="https://github.com/user-attachments/assets/7e148519-8b6a-4736-8225-160dbff456f0" />
 
-create a sweep. choose sketch 3 to be the edge to be sweep'd and the curve as a sweep path. u should have something like this.
 
+<img width="1136" height="693" alt="image" src="https://github.com/user-attachments/assets/b2c27e0a-eb8e-4012-8dfb-f91a076c0aff" />
 
-<img width="1009" height="602" alt="image" src="https://github.com/user-attachments/assets/376d9a1f-b36c-4d72-b92d-b6dabac96aac" />
 
+<img width="1075" height="711" alt="image" src="https://github.com/user-attachments/assets/c8430ef9-b647-4209-b8e9-719f71e65e26" />
 
-alr, now create a new sketch, once again, and choose the front plane. like sketch 1, we'll create some markers:
 
+<img width="1085" height="709" alt="image" src="https://github.com/user-attachments/assets/c4446ff5-a16f-4f0b-a0a7-e6d8a0ef49fd" />
 
-- draw a 47.5 mm line up from the origin
-- draw a 46 mm line up starting on the origin line and parallel to the origin
-- draw a 4 mm line left where its right end point should be somewhere on the 47.5 line
 
+<img width="1095" height="712" alt="image" src="https://github.com/user-attachments/assets/62e3506d-ce4e-4704-99b2-0c2d6319d602" />
 
-create a mushroom shaped figure like this one:
 
+<img width="1095" height="711" alt="image" src="https://github.com/user-attachments/assets/a5ac11d6-8570-4039-b0da-614854aba285" />
 
-<img width="1290" height="891" alt="image" src="https://github.com/user-attachments/assets/71394fe1-1b21-46ce-9c94-9380c68be8dd" />
 
+<img width="1095" height="711" alt="image" src="https://github.com/user-attachments/assets/75d3abd9-f6f1-43f2-a8c7-52666cd56a65" />
 
-like the first sketch, revolve that figure so it becomes the top of the bao bun!
 
+<img width="1095" height="711" alt="image" src="https://github.com/user-attachments/assets/a41c9d0f-2c48-408c-84d6-90fba7c618a0" />
 
-back to the twist mechanism, select the thicken tool, choose the sweeped face, select mid-plane for symmetry, then set the thickness to 0.2mm, creating a gap for our twisted piece.
 
+<img width="1025" height="750" alt="image" src="https://github.com/user-attachments/assets/5411b0a2-a195-41f1-8afd-bcecb215342a" />
 
-<img width="1130" height="686" alt="image" src="https://github.com/user-attachments/assets/cbebcb23-92d6-4317-b7a2-0ce922b356c5" />
+
+<img width="1072" height="760" alt="image" src="https://github.com/user-attachments/assets/16b6a46c-d7ca-4662-9fac-21ed66b530b0" />
+
+
+<img width="1000" height="760" alt="image" src="https://github.com/user-attachments/assets/1abe1075-99c7-4c33-a750-59392e66bdd9" />
+
+
+then remove the unnecessary cylindrical face,
+
+
+<img width="927" height="650" alt="image" src="https://github.com/user-attachments/assets/da93db9e-c8f7-408a-9e93-d0481a298081" />
+
+
+now at this point, u should have 37 parts and 1 curve, now onto the steam basket!
+
+
+create two new part studios, one for the basket and one for the lid, 
+
+
+create a new circle, extrude it, then shell it to make room for our bun,
+
+
+<img width="1026" height="755" alt="image" src="https://github.com/user-attachments/assets/6fd4ad09-1f90-4280-a86c-df0003ad5042" />
+
+
+<img width="1026" height="783" alt="image" src="https://github.com/user-attachments/assets/50c4b945-4d46-43e5-b90a-dd18cee6cf99" />
+
+
+<img width="1026" height="813" alt="image" src="https://github.com/user-attachments/assets/f472cb98-0200-41ab-9ae9-b033f2acb9a6" />
+
+
+fillet it,
+
+
+<img width="1020" height="617" alt="image" src="https://github.com/user-attachments/assets/f5e1496c-2921-4188-b9f6-8b459d5a0ff5" />
+
+
+create a new plane cuz we're going to add threads on the basket's surface,
+
+
+<img width="855" height="572" alt="image" src="https://github.com/user-attachments/assets/e1eaf712-0627-4a84-b14c-783712019d2a" />
+
+
+create a new sketch for and make something like this,
+
+
+<img width="936" height="712" alt="image" src="https://github.com/user-attachments/assets/9671c63a-828d-4170-b815-c6b5431ec241" />
+
+
+wrap it onto the surface,
+
+
+<img width="891" height="607" alt="image" src="https://github.com/user-attachments/assets/086a6d67-2192-45d4-9dd6-4719e08043c1" />
+
+
+for the lid, create a new sketch and extrude it,
+
+
+<img width="1041" height="707" alt="image" src="https://github.com/user-attachments/assets/44be2aa5-c961-4056-be55-6ffee6bf1b63" />
+
+
+<img width="959" height="620" alt="image" src="https://github.com/user-attachments/assets/a0e496cb-4c0b-4878-9000-c7bbc8677240" />
+
+
+create another sketch and extrude it to form a bit of shape,
+
+
+<img width="966" height="456" alt="Screenshot 2026-12-29 175110" src="https://github.com/user-attachments/assets/ccecc55d-1f93-415f-908c-3656ea5ffcda" />
+
+
+<img width="931" height="623" alt="Screenshot 2026-12-29 175144" src="https://github.com/user-attachments/assets/6baa9262-9ea9-4f30-89f5-47dc272c9dc3" />
+
+
+*sigh*, create yet another sketch and create a criss cross shape. fillet it,
+
+
+<img width="1057" height="587" alt="Screenshot 2026-12-29 175401" src="https://github.com/user-attachments/assets/3130a60e-8035-4119-bbd0-e0a91ba1e4fa" />
+
+
+<img width="915" height="783" alt="Screenshot 2026-12-29 175452" src="https://github.com/user-attachments/assets/f3fc2254-6123-402b-a6eb-23ae9ab7f458" />
+
+
+create the sketches for the lid, the face and a curvy path, then sweep it,
+
+
+<img width="1006" height="651" alt="Screenshot 2026-12-29 175546" src="https://github.com/user-attachments/assets/7150c489-5fbf-4e80-9a45-21b9d3299563" />
+
+
+<img width="1004" height="721" alt="Screenshot 2026-12-29 175639" src="https://github.com/user-attachments/assets/b21ef532-7bce-417b-aa65-0692de99f32d" />
+
+
+<img width="943" height="571" alt="image" src="https://github.com/user-attachments/assets/980e640f-f1ff-4906-8cd6-680414887da0" />
+
+
+finally, fillet the bottom,
+
+
+<img width="1026" height="783" alt="image" src="https://github.com/user-attachments/assets/e1351229-a597-48c4-85fd-d7cf262dac9b" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
