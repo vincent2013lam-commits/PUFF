@@ -95,11 +95,11 @@ for the steam basket, create a new sketch, extrude it, then shell it, and finall
 
 <img width="1006" height="709" alt="Screenshot 2026-12-30 122411" src="https://github.com/user-attachments/assets/2e118894-ae4a-4e3c-84ff-ad81da5c7e66" />
 
-<img width="998" height="668" alt="Screenshot 2026-12-30 122551" src="https://github.com/user-attachments/assets/132aa6e3-cab7-4e94-949c-8d8869f1dd63" />
+<img width="601" height="679" alt="Screenshot 2026-12-30 131411" src="https://github.com/user-attachments/assets/0e8bf7b3-b854-411f-a89a-0bcd3c31fb2a" />
 
 # VII
 
-create a new plane, create the threads and wrap it onto the basket surface,
+create a new plane, create the threads and wrap it onto the basket surface, 
 
 <img width="1107" height="515" alt="Screenshot 2026-12-30 122618" src="https://github.com/user-attachments/assets/0ccb6e06-63a6-49eb-93be-24c888b100a9" />
 
@@ -139,7 +139,7 @@ create a handle then fillet the bottom,
 
 <img width="1020" height="533" alt="image" src="https://github.com/user-attachments/assets/0375c559-e084-4508-8dbf-6c73ce3b2384" />
 
-<img width="1006" height="576" alt="image" src="https://github.com/user-attachments/assets/033d4b95-8e7c-4bc0-b87e-dd7d9c9b6eb5" />
+<img width="972" height="593" alt="image" src="https://github.com/user-attachments/assets/cdf46e88-d1cf-47c7-9910-6b5744e0426c" />
 
 # ASSEMBLY
 
