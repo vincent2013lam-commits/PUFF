@@ -2,8 +2,7 @@
 
 Interested in making a satisfying twist dumpling fidget goin' viral? Caution: will melt ur heart.
 
-<img width="896" height="535" alt="image" src="https://github.com/user-attachments/assets/92d5269d-5f39-45d8-8655-ac915ebfed94" />
-
+<img width="901" height="595" alt="image" src="https://github.com/user-attachments/assets/a48f03c3-b6d8-4271-91cd-0a7493ce1a75" />
 
 https://cad.onshape.com/documents/377ea87335a68fbb25a6b3b1/w/21a67e54e0c01c03c45b0917/e/6de1c1f68b98c40e479fc7a4
 
