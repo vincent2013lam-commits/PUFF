@@ -1,257 +1,157 @@
 # PUFF
 
-
 Interested in making a satisfying twist dumpling fidget goin' viral? Caution: will melt ur heart.
 
-
-<img width="634" height="484" alt="image" src="https://github.com/user-attachments/assets/ba8533b9-7559-4fdd-bccd-265a34642874" />
+<img width="896" height="535" alt="image" src="https://github.com/user-attachments/assets/92d5269d-5f39-45d8-8655-ac915ebfed94" />
 
 
 https://cad.onshape.com/documents/377ea87335a68fbb25a6b3b1/w/21a67e54e0c01c03c45b0917/e/6de1c1f68b98c40e479fc7a4
 
-
-
 # SETTING UP
 
-
 for this, i recommend Onshape, my fav. and it's beginner friendly. create an account if u haven't already
-
 
 if u are stuck on a particular step, take a look at key words and search up on your browser. otherwise, pay attention closely to the images for most of the minor info. thanks!
 
 
-# DESIGN
+# I
 
+create a sketch on the Front plane. use the spline and line tools to make a closed shape. then select the revolve tool to create the bao bun shape by choose the vertical axis as the center of the revolution and your closed face as the one revolving,
 
-first up, we'll sketch the dumpling's shape from the Front Plane. an ideal dumpling should be 47 mm x 32 mm. try to make it like this,
+<img width="1053" height="838" alt="image" src="https://github.com/user-attachments/assets/6306576b-2ce6-43b7-b228-2b73412d29a0" />
 
+<img width="910" height="576" alt="image" src="https://github.com/user-attachments/assets/193beaeb-e519-4b7a-bec3-5b786739b692" />
 
-<img width="887" height="681" alt="image" src="https://github.com/user-attachments/assets/32aa608b-4a7f-4b6a-b007-832a8997fe5b" />
+# II
 
+create a new sketch on the top plane. make a center point circle with a diameter of 4mm. turn it into a cylinder using extrude, then helix it,
 
-then u want to revolve it,
+<img width="1363" height="732" alt="image" src="https://github.com/user-attachments/assets/7104d486-81be-4794-be89-87ca33fd181f" />
 
+<img width="999" height="604" alt="image" src="https://github.com/user-attachments/assets/b0f2513c-00fb-4b3a-ab5a-3915a1e21428" />
 
-<img width="1153" height="707" alt="image" src="https://github.com/user-attachments/assets/ccbd937a-86af-4027-ba21-215004d1c527" />
+<img width="1035" height="588" alt="image" src="https://github.com/user-attachments/assets/c7d9680b-8dd0-470e-b9da-942f63cf1cae" />
 
+# III
 
-we're going to create the twisting motion, start by creating another sketch on the Top Plane, then extrude it
+create a new sketch on the top plane like this. then sweep and thicken it. these are going to slice the bao bun, so transform it lower and on goes boolean subtract,
 
+<img width="1128" height="769" alt="image" src="https://github.com/user-attachments/assets/99113e8a-c76d-413d-b272-6c8347e109f6" />
 
-<img width="935" height="715" alt="image" src="https://github.com/user-attachments/assets/f72be390-ecdc-49c3-8e9c-f60f262da546" />
+<img width="1062" height="682" alt="image" src="https://github.com/user-attachments/assets/cfc05e4f-c14e-4adb-8c6f-d9808b894ddd" />
 
+<img width="721" height="427" alt="image" src="https://github.com/user-attachments/assets/8d0e125a-74da-4e00-9d8c-686a45e9ba80" />
 
-<img width="595" height="593" alt="image" src="https://github.com/user-attachments/assets/54fd21a7-1279-4e86-a4f4-3b63afe59d8c" />
+<img width="732" height="586" alt="image" src="https://github.com/user-attachments/assets/699d0ea8-b114-40ad-b4d2-df99f3394eb7" />
 
+<img width="789" height="521" alt="image" src="https://github.com/user-attachments/assets/a815fa98-81bb-42bd-8874-88476fdf123d" />
 
-use the cylindrical face for your helix,
+<img width="745" height="571" alt="image" src="https://github.com/user-attachments/assets/045ad05d-3199-41db-92e3-0079570de63c" />
 
+<img width="704" height="506" alt="image" src="https://github.com/user-attachments/assets/708a2ff0-aac5-413c-b5d5-8a58c4cf6ee0" />
 
-<img width="626" height="616" alt="image" src="https://github.com/user-attachments/assets/3b3dde1b-1801-43d2-bdf7-9b7386c36889" />
+# IV
 
+create a new sketch for a marker for a new plane (that's a lot of for's). then create a new sketch for the mouth and drill it into the bun,
 
-create another sketch for this split in this specific direction and shape,
+<img width="870" height="769" alt="image" src="https://github.com/user-attachments/assets/f1c001ba-56d7-4afb-9300-8c4079925f5d" />
 
+<img width="762" height="682" alt="image" src="https://github.com/user-attachments/assets/e6119345-8def-4f64-8ec4-8f920948d08e" />
 
-<img width="857" height="749" alt="image" src="https://github.com/user-attachments/assets/dcdaee13-9795-4582-b8e4-f77b2d9c1694" />
+<img width="1217" height="564" alt="image" src="https://github.com/user-attachments/assets/344d99c5-c848-4e5d-9744-83ac640e5de0" />
 
+<img width="1458" height="858" alt="image" src="https://github.com/user-attachments/assets/6d17e781-b79d-4933-9eb8-82de0ca59940" />
 
-sweep it,
+# V
 
+for the eyes and blush, sketch'em, apply them onto the bao bun surface, drill them, and them fill'em,
 
-<img width="908" height="589" alt="image" src="https://github.com/user-attachments/assets/d33ab11d-96b0-414e-9aab-179b303cc478" />
+eyes,
 
+<img width="1151" height="742" alt="image" src="https://github.com/user-attachments/assets/6dee2a32-64ac-4377-a9d4-2fea35602ccd" />
 
-then thicken that sweep, 
+<img width="1104" height="809" alt="image" src="https://github.com/user-attachments/assets/76c2229a-a6d9-4638-8d04-9b2fcaf2a5d3" />
 
+<img width="1104" height="611" alt="image" src="https://github.com/user-attachments/assets/ea0b5194-8f6d-4a54-9823-a3096e4e54ad" />
 
-<img width="852" height="544" alt="image" src="https://github.com/user-attachments/assets/4babcc62-5471-4084-8591-7cf770d63db0" />
+<img width="1104" height="566" alt="image" src="https://github.com/user-attachments/assets/66518017-413e-419f-93f2-738e2e4e9b25" />
 
+blush,
 
-make a circular pattern then split the dumpling by boolean subtract,
+<img width="1106" height="524" alt="image" src="https://github.com/user-attachments/assets/e3607e02-73ee-40d6-b6ca-676a96c08d94" />
 
+<img width="1104" height="640" alt="image" src="https://github.com/user-attachments/assets/68df9c9b-3b61-47ee-bd18-88c52d0092a6" />
 
-<img width="916" height="674" alt="image" src="https://github.com/user-attachments/assets/b0f1caf6-62a1-4291-99f4-61c10bb25801" />
+<img width="1080" height="569" alt="Screenshot 2026-12-30 122118" src="https://github.com/user-attachments/assets/1c23d9e5-bd48-48a4-ad3d-dc6f662e7579" />
 
+<img width="1082" height="524" alt="Screenshot 2026-12-30 122202" src="https://github.com/user-attachments/assets/be4ffecb-7cd6-4f3c-9d39-7ac1a6f08ca6" />
 
-<img width="834" height="550" alt="image" src="https://github.com/user-attachments/assets/bf32213f-8b66-4a90-b376-1ca9fe32197a" />
+# VI
 
+for the steam basket, create a new sketch, extrude it, then shell it, and finally fillet it,
 
-create another sketch to create a new plane for the face,
+<img width="854" height="572" alt="Screenshot 2026-12-30 122348" src="https://github.com/user-attachments/assets/ab5a3c7f-e0ab-4fa1-a3a3-8d9eedfde3a9" />
 
+<img width="1059" height="571" alt="Screenshot 2026-12-30 122359" src="https://github.com/user-attachments/assets/43537568-4f92-40e1-9c65-a5cd4a3ae4ae" />
 
-<img width="816" height="599" alt="image" src="https://github.com/user-attachments/assets/bbf94c22-7ce6-4eec-9188-fdc53d45e1b1" />
+<img width="1006" height="709" alt="Screenshot 2026-12-30 122411" src="https://github.com/user-attachments/assets/2e118894-ae4a-4e3c-84ff-ad81da5c7e66" />
 
+<img width="998" height="668" alt="Screenshot 2026-12-30 122551" src="https://github.com/user-attachments/assets/132aa6e3-cab7-4e94-949c-8d8869f1dd63" />
 
-<img width="1075" height="837" alt="image" src="https://github.com/user-attachments/assets/53e94777-bd28-4bde-ae69-d3e9a2e770c2" />
+# VII
 
+create a new plane, create the threads and wrap it onto the basket surface,
 
-create the mouth and then extrude it,
+<img width="1107" height="515" alt="Screenshot 2026-12-30 122618" src="https://github.com/user-attachments/assets/0ccb6e06-63a6-49eb-93be-24c888b100a9" />
 
+<img width="995" height="735" alt="Screenshot 2026-12-30 122630" src="https://github.com/user-attachments/assets/cd37d341-6130-4887-adf4-5eb31e377a15" />
 
-<img width="1026" height="724" alt="image" src="https://github.com/user-attachments/assets/5bde5ae5-d7a9-49fc-8c88-b5f71c02af77" />
+<img width="1002" height="752" alt="image" src="https://github.com/user-attachments/assets/c413e7e5-2ad3-40fd-99fc-42445c6d9193" />
 
+# VIII
 
-<img width="1042" height="640" alt="image" src="https://github.com/user-attachments/assets/dfce4fbc-f323-4dd0-9432-2c63f56aa91d" />
+for the general shape of the lid, create a new sketch, extrude it, create a smaller sketch, then remove the inner circle,
 
+<img width="1092" height="510" alt="image" src="https://github.com/user-attachments/assets/c49e34f8-af22-4ab4-b5cf-739c718c6163" />
 
-sketch the eyes and blush, split the sketches with the bao bun faces, then create the hollow eyes and blush
+<img width="799" height="545" alt="image" src="https://github.com/user-attachments/assets/0e34e199-21f0-430d-b59d-210a80a63ce5" />
 
+<img width="1166" height="500" alt="image" src="https://github.com/user-attachments/assets/ee3c8609-303e-4c70-b32f-20803246ae19" />
 
-<img width="1143" height="676" alt="image" src="https://github.com/user-attachments/assets/5698bf63-79f8-4363-b3b2-62acd6932290" />
+<img width="972" height="581" alt="image" src="https://github.com/user-attachments/assets/3ebc8ce1-4dc3-4aa0-b16f-ece05fd11990" />
 
+# IX
 
-<img width="1036" height="676" alt="image" src="https://github.com/user-attachments/assets/7e148519-8b6a-4736-8225-160dbff456f0" />
+create a new sketch, extrude, and fillet for a criss cross shape,
 
+<img width="1166" height="617" alt="image" src="https://github.com/user-attachments/assets/21d20eb0-ebde-4706-9f5e-22533f876866" />
 
-<img width="1136" height="693" alt="image" src="https://github.com/user-attachments/assets/b2c27e0a-eb8e-4012-8dfb-f91a076c0aff" />
+<img width="984" height="720" alt="image" src="https://github.com/user-attachments/assets/0908fc7c-be15-40f4-8c53-f6d46f787297" />
 
+<img width="1148" height="585" alt="image" src="https://github.com/user-attachments/assets/e9ddd8fa-6bc3-43e9-844d-21f25ad4cb60" />
 
-<img width="1075" height="711" alt="image" src="https://github.com/user-attachments/assets/c8430ef9-b647-4209-b8e9-719f71e65e26" />
+# X
 
+create a handle then fillet the bottom,
 
-<img width="1085" height="709" alt="image" src="https://github.com/user-attachments/assets/c4446ff5-a16f-4f0b-a0a7-e6d8a0ef49fd" />
+<img width="1027" height="665" alt="image" src="https://github.com/user-attachments/assets/e5d5348d-cd7b-418c-acc3-646c17880d14" />
 
+<img width="1166" height="505" alt="image" src="https://github.com/user-attachments/assets/2f362327-d53b-487c-97c4-680b4e96d053" />
 
-<img width="1095" height="712" alt="image" src="https://github.com/user-attachments/assets/62e3506d-ce4e-4704-99b2-0c2d6319d602" />
+<img width="1020" height="533" alt="image" src="https://github.com/user-attachments/assets/0375c559-e084-4508-8dbf-6c73ce3b2384" />
 
+<img width="1006" height="576" alt="image" src="https://github.com/user-attachments/assets/033d4b95-8e7c-4bc0-b87e-dd7d9c9b6eb5" />
 
-<img width="1095" height="711" alt="image" src="https://github.com/user-attachments/assets/a5ac11d6-8570-4039-b0da-614854aba285" />
+# ASSEMBLY
 
+to put it all together, go to the assembly tab, insert every part and there u have it! ur bao bun set!
 
-<img width="1095" height="711" alt="image" src="https://github.com/user-attachments/assets/75d3abd9-f6f1-43f2-a8c7-52666cd56a65" />
+# CREDITS 
 
 
-<img width="1095" height="711" alt="image" src="https://github.com/user-attachments/assets/a41c9d0f-2c48-408c-84d6-90fba7c618a0" />
+Toddy's Trinkets: Maker World
 
-
-<img width="1025" height="750" alt="image" src="https://github.com/user-attachments/assets/5411b0a2-a195-41f1-8afd-bcecb215342a" />
-
-
-<img width="1072" height="760" alt="image" src="https://github.com/user-attachments/assets/16b6a46c-d7ca-4662-9fac-21ed66b530b0" />
-
-
-<img width="1000" height="760" alt="image" src="https://github.com/user-attachments/assets/1abe1075-99c7-4c33-a750-59392e66bdd9" />
-
-
-then remove the unnecessary cylindrical face,
-
-
-<img width="927" height="650" alt="image" src="https://github.com/user-attachments/assets/da93db9e-c8f7-408a-9e93-d0481a298081" />
-
-
-now at this point, u should have 37 parts and 1 curve, now onto the steam basket!
-
-
-create two new part studios, one for the basket and one for the lid, 
-
-
-create a new circle, extrude it, then shell it to make room for our bun,
-
-
-<img width="1026" height="755" alt="image" src="https://github.com/user-attachments/assets/6fd4ad09-1f90-4280-a86c-df0003ad5042" />
-
-
-<img width="1026" height="783" alt="image" src="https://github.com/user-attachments/assets/50c4b945-4d46-43e5-b90a-dd18cee6cf99" />
-
-
-<img width="1026" height="813" alt="image" src="https://github.com/user-attachments/assets/f472cb98-0200-41ab-9ae9-b033f2acb9a6" />
-
-
-fillet it,
-
-
-<img width="1020" height="617" alt="image" src="https://github.com/user-attachments/assets/f5e1496c-2921-4188-b9f6-8b459d5a0ff5" />
-
-
-create a new plane cuz we're going to add threads on the basket's surface,
-
-
-<img width="855" height="572" alt="image" src="https://github.com/user-attachments/assets/e1eaf712-0627-4a84-b14c-783712019d2a" />
-
-
-create a new sketch for and make something like this,
-
-
-<img width="936" height="712" alt="image" src="https://github.com/user-attachments/assets/9671c63a-828d-4170-b815-c6b5431ec241" />
-
-
-wrap it onto the surface,
-
-
-<img width="891" height="607" alt="image" src="https://github.com/user-attachments/assets/086a6d67-2192-45d4-9dd6-4719e08043c1" />
-
-
-for the lid, create a new sketch and extrude it,
-
-
-<img width="1041" height="707" alt="image" src="https://github.com/user-attachments/assets/44be2aa5-c961-4056-be55-6ffee6bf1b63" />
-
-
-<img width="959" height="620" alt="image" src="https://github.com/user-attachments/assets/a0e496cb-4c0b-4878-9000-c7bbc8677240" />
-
-
-create another sketch and extrude it to form a bit of shape,
-
-
-<img width="966" height="456" alt="Screenshot 2026-12-29 175110" src="https://github.com/user-attachments/assets/ccecc55d-1f93-415f-908c-3656ea5ffcda" />
-
-
-<img width="931" height="623" alt="Screenshot 2026-12-29 175144" src="https://github.com/user-attachments/assets/6baa9262-9ea9-4f30-89f5-47dc272c9dc3" />
-
-
-*sigh*, create yet another sketch and create a criss cross shape. fillet it,
-
-
-<img width="1057" height="587" alt="Screenshot 2026-12-29 175401" src="https://github.com/user-attachments/assets/3130a60e-8035-4119-bbd0-e0a91ba1e4fa" />
-
-
-<img width="915" height="783" alt="Screenshot 2026-12-29 175452" src="https://github.com/user-attachments/assets/f3fc2254-6123-402b-a6eb-23ae9ab7f458" />
-
-
-create the sketches for the lid, the face and a curvy path, then sweep it,
-
-
-<img width="1006" height="651" alt="Screenshot 2026-12-29 175546" src="https://github.com/user-attachments/assets/7150c489-5fbf-4e80-9a45-21b9d3299563" />
-
-
-<img width="1004" height="721" alt="Screenshot 2026-12-29 175639" src="https://github.com/user-attachments/assets/b21ef532-7bce-417b-aa65-0692de99f32d" />
-
-
-<img width="943" height="571" alt="image" src="https://github.com/user-attachments/assets/980e640f-f1ff-4906-8cd6-680414887da0" />
-
-
-finally, fillet the bottom,
-
-
-<img width="1026" height="783" alt="image" src="https://github.com/user-attachments/assets/e1351229-a597-48c4-85fd-d7cf262dac9b" />
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-credit: Maker's World 
-
+https://makerworld.com/en/models/2853517-twisty-bao-buns-viral-dumplings-15-slices?from=search#profileId-3183166
 
 
 
