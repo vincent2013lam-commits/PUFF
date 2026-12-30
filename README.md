@@ -7,6 +7,9 @@ Interested in making a satisfying twist dumpling fidget goin' viral? Caution: wi
 <img width="634" height="484" alt="image" src="https://github.com/user-attachments/assets/ba8533b9-7559-4fdd-bccd-265a34642874" />
 
 
+https://cad.onshape.com/documents/377ea87335a68fbb25a6b3b1/w/21a67e54e0c01c03c45b0917/e/6de1c1f68b98c40e479fc7a4
+
+
 
 # SETTING UP
 
@@ -222,6 +225,32 @@ finally, fillet the bottom,
 
 
 <img width="1026" height="783" alt="image" src="https://github.com/user-attachments/assets/e1351229-a597-48c4-85fd-d7cf262dac9b" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+credit: Maker's World 
 
 
 
