@@ -152,6 +152,8 @@ Toddy's Trinkets: Maker World
 
 https://makerworld.com/en/models/2853517-twisty-bao-buns-viral-dumplings-15-slices?from=search#profileId-3183166
 
+Google AI assisted with instructions of the twisting mechanism and errors mostly regarding in boolean subtract
+
 
 
 
