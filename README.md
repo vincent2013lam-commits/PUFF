@@ -4,6 +4,10 @@
 Interested in making a satisfying twist dumpling fidget goin' viral? Caution: will melt ur heart.
 
 
+<img width="634" height="484" alt="image" src="https://github.com/user-attachments/assets/ba8533b9-7559-4fdd-bccd-265a34642874" />
+
+
+
 # SETTING UP
 
 
